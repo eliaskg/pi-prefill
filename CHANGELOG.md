@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.2.4] - 2026-11-28
+
+### Added
+
+- **[Sushi](https://github.com/beamivalice/sushi)** as a supported engine. Add your Sushi provider id to `providers`.
+
 ## [0.2.3] - 2026-11-16
 
 ### Changed
